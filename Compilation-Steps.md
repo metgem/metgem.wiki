@@ -104,7 +104,7 @@ conda install pywin32
 # Install py2cytoscape
 Linux or Mac OS X:
 ```bash
-conda install py2cytoscape
+conda install py2cytoscape -c conda-forge
 ```
 
 Windows:
