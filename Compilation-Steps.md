@@ -101,6 +101,17 @@ conda activate metgem
 conda install pywin32
 ```
 
+# Install py2cytoscape
+Linux or Mac OS X:
+```bash
+conda install py2cytoscape
+```
+
+Windows:
+```bash
+pip install py2cytoscape
+```
+
 # Install libmetgem
 ```bash
 conda install libmetgem --use-local
