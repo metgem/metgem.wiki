@@ -55,14 +55,19 @@ PyQtNetworkView:
 git clone https://github.com/metgem/PyQtNetworkView.git
 ```
 
+forceatlas2:
+```bash
+git clone https://github.com/metgem/forceatlas2.git
+```
+
 # Install conda build
 ```bash
 conda install conda-build conda-verify
 ```
 
-# Install numpy and pyqt in base environment
+# Install numpy, cython and pyqt in base environment
 ```bash
-conda install numpy
+conda install cython numpy pyqt
 ```
 
 # Compile libmetgem
@@ -73,6 +78,11 @@ conda build libmetgem/recipes --python=3.7
 # Compile PyQtNetworkView
 ```bash
 conda build PyQtNetworkView/recipes --python=3.7 -c conda-forge
+```
+
+# Compile forceatlas2
+```bash
+conda build forceatlas2/recipes --python=3.7
 ```
 
 # Create metgem environment
@@ -103,8 +113,23 @@ conda install pyqtnetworkview --use-local -c conda-forge
 
 # Install ForceAtlas2
 ```bash
-conda install cython
-pip install git+https://github.com/metgem/forceatlas2.git
+conda install forceatlas2 --use-local
+```
+
+# Install igraph
+Linux or Mac OS X:
+```bash
+conda install -c conda-forge python-igraph
+```
+
+Windows:
+```bash
+conda install -c vtraag python-igraph
+```
+
+# Install Invoke
+```bash
+conda install invoke
 ```
 
 # Compile resources
