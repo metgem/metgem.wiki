@@ -1,21 +1,42 @@
 # Install [miniconda](https://docs.conda.io/en/latest/miniconda.html)
 Linux:
 ```bash
-wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O $HOME/download/miniconda.sh;
+wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh -O $HOME/miniconda.sh;
+bash $HOME/miniconda.sh -b -p $HOME/miniconda;
+export PATH="$HOME/miniconda/bin:$PATH"
 ```
 
 Mac OS X:
 ```bash
-wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh -O $HOME/download/miniconda.sh;
+wget https://repo.continuum.io/miniconda/Miniconda3-latest-MacOSX-x86_64.sh -O $HOME/miniconda.sh;
+bash $HOME/miniconda.sh -b -p $HOME/miniconda;
 ```
 
 Windows:
-> Download [miniconda](https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe) and run setup
+> Download and install [miniconda](https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe)
 
-# Install XCode (Mac OS X)
+# Install compiler
+Ubuntu Linux:
+```bash
+sudo apt install build-essential mesa-common-dev
+```
+
+Mac OS X:
 ```bash
 xcode-select --install
 ```
+
+Windows:
+> Download and install [Visual Studio](https://visualstudio.microsoft.com/fr/vs/community/)
+
+# Install git (Linux or Windows)
+Ubuntu Linux:
+```bash
+sudo apt install git
+```
+
+Windows:
+> Download and install [Git for Windows](https://gitforwindows.org/)
 
 # Clone repositories
 metgem:
