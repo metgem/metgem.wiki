@@ -28,7 +28,7 @@ xcode-select --install
 ```
 
 Windows:
-> Download and install [Visual Studio](https://visualstudio.microsoft.com/fr/vs/community/)
+> Download and install [Visual Studio 2015 Community](https://stackoverflow.com/questions/44290672/how-to-download-visual-studio-community-edition-2015-not-2017). Select "Common Tools for Visual C++ 2015" and "Tools (1.4.1) and Windows 10 SDK (10.0.14393)".
 
 # Install git (Linux or Windows)
 Ubuntu Linux:
